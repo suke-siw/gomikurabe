@@ -1,4 +1,4 @@
-import { DEFAULT_LOCATIONS, MUNICIPALITY_CONFIG } from "./src/config/municipalities.js";
+import { MUNICIPALITY_CONFIG } from "./src/config/municipalities.js";
 
 // 「撮影する」（カメラ）と「写真を選ぶ」（保存済みの写真）の2つの入力
 const fileInputs = ["camera-input", "photo-input"]
@@ -176,10 +176,15 @@ function getSavedCities() {
 
   const valid = (cityId) => Object.hasOwn(MUNICIPALITY_CONFIG, cityId ?? "");
 
-  return {
-    currentCity: valid(saved?.current?.city) ? saved.current.city : DEFAULT_LOCATIONS.current,
-    previousCity: valid(saved?.previous?.city) ? saved.previous.city : DEFAULT_LOCATIONS.previous,
+  // 保存できない端末では、地域設定の画面で選ばれている自治体を使う
+  const pick = (name) => {
+    const savedCity = saved?.[name]?.city;
+    if (valid(savedCity)) return savedCity;
+    const selected = document.getElementById(`${name}-city`)?.value;
+    return valid(selected) ? selected : Object.keys(MUNICIPALITY_CONFIG)[0];
   };
+
+  return { currentCity: pick("current"), previousCity: pick("previous") };
 }
 
 /**
@@ -424,7 +429,7 @@ async function identifyPhoto(file) {
     }
 
     clearLoadingTimers();
-    // サーバーが実際に使った街（未登録の街などは初期設定に置き換わる）で表示する
+    // サーバーが判定に使った街で表示する
     renderResults(payload.results, {
       currentCity: payload.currentCity ?? requestCities.currentCity,
       previousCity: payload.previousCity ?? requestCities.previousCity,

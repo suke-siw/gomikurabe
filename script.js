@@ -6,7 +6,6 @@ import {
   loadSchedules,
   mapCategory,
 } from "./src/utils/garbage-mapping.js";
-import { DEFAULT_LOCATIONS } from "./src/config/municipalities.js";
 
 const STORAGE_KEY = "move-gomi-navi.locations";
 
@@ -167,21 +166,11 @@ function getTownBlocks(townRecord) {
 function populateCityOptions() {
   const options = cityOptions();
 
+  // 最初は自治体を選んでいない状態にする（利用者が自分の自治体を選ぶ）
   for (const location of Object.values(LOCATIONS)) {
-    setOptions(location.city, options);
+    setOptions(location.city, options, "自治体を選択");
+    location.city.value = "";
   }
-
-  // 初期表示の自治体は src/config/municipalities.js の DEFAULT_LOCATIONS で決める
-  const cityIds = Object.keys(MUNICIPALITIES);
-  const currentDefault = cityIds.includes(DEFAULT_LOCATIONS.current)
-    ? DEFAULT_LOCATIONS.current
-    : cityIds[0];
-  const previousDefault = cityIds.includes(DEFAULT_LOCATIONS.previous)
-    ? DEFAULT_LOCATIONS.previous
-    : cityIds.find((id) => id !== currentDefault) || currentDefault;
-
-  LOCATIONS.current.city.value = currentDefault;
-  LOCATIONS.previous.city.value = previousDefault;
 
   populateTowns("current");
   populateTowns("previous");
@@ -789,7 +778,11 @@ function populateComparisonFilter(differingItems) {
   select.value = counts.has(selected) ? selected : "";
 }
 
-function renderComparisonList() {
+/**
+ * 比較一覧を描く。appendFrom を渡すと（「もっと見る」のとき）、表示済みのカードは残して
+ * その続きだけを足す。一覧を作り直すと一瞬ページが短くなり、画面が上に戻されるため。
+ */
+function renderComparisonList({ appendFrom = 0 } = {}) {
   const query = normalize(elements.comparisonSearch.value);
   const differingItems = buildCommonItems();
 
@@ -804,7 +797,7 @@ function renderComparisonList() {
   );
 
   elements.commonItemCount.textContent = `${matches.length}件`;
-  elements.comparisonResults.replaceChildren();
+  if (!appendFrom) elements.comparisonResults.replaceChildren();
   elements.comparisonMore.hidden = true;
 
   if (!hasSavedLocations()) {
@@ -836,7 +829,7 @@ function renderComparisonList() {
 
   const fragment = document.createDocumentFragment();
 
-  for (const entry of shown) {
+  for (const entry of shown.slice(appendFrom)) {
     fragment.append(createComparisonCard(entry));
   }
 
@@ -1600,8 +1593,9 @@ elements.toggleSettings.addEventListener("click", () => {
 elements.comparisonSearch.addEventListener("input", resetComparisonList);
 elements.comparisonFilter.addEventListener("change", resetComparisonList);
 elements.comparisonMore.addEventListener("click", () => {
+  const alreadyShown = comparisonLimit;
   comparisonLimit += COMPARISON_PAGE_SIZE;
-  renderComparisonList();
+  renderComparisonList({ appendFrom: alreadyShown });
 });
 
 elements.itemSearch.addEventListener("input", renderSuggestions);

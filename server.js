@@ -5,7 +5,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { GoogleGenAI } from "@google/genai";
-import { MUNICIPALITY_CONFIG, DEFAULT_LOCATIONS, ITEM_ALIASES } from "./src/config/municipalities.js";
+import { MUNICIPALITY_CONFIG, ITEM_ALIASES } from "./src/config/municipalities.js";
 import { GARBAGE_CATEGORIES, mapCategory } from "./src/utils/garbage-mapping.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -449,11 +449,17 @@ app.post("/api/identify", async (req, res) => {
   try {
     const { imageBase64, mediaType, fileKey } = req.body ?? {};
 
-    // 画面の地域設定（今の街・前の街）。未指定や未登録の街は初期設定を使う
-    const pickCity = (value, fallback) =>
-      typeof value === "string" && Object.hasOwn(MUNICIPALITY_CONFIG, value) ? value : fallback;
-    const currentCity = pickCity(req.body?.currentCity, DEFAULT_LOCATIONS.current);
-    const previousCity = pickCity(req.body?.previousCity, DEFAULT_LOCATIONS.previous);
+    // 画面の地域設定（今の街・前の街）。登録されている街だけを受け付ける
+    const isKnownCity = (value) =>
+      typeof value === "string" && Object.hasOwn(MUNICIPALITY_CONFIG, value);
+    const currentCity = req.body?.currentCity;
+    const previousCity = req.body?.previousCity;
+
+    if (!isKnownCity(currentCity) || !isKnownCity(previousCity)) {
+      return res.status(400).json({
+        error: "地域設定の自治体を選び直してから、もう一度お試しください。",
+      });
+    }
 
     if (fileKey !== undefined && (typeof fileKey !== "string" || fileKey.length > 300)) {
       return res.status(400).json({

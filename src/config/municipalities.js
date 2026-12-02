@@ -332,12 +332,6 @@ export const MUNICIPALITY_CONFIG = {
   },
 };
 
-// 地域設定の画面を最初に開いたときに選ばれている自治体
-export const DEFAULT_LOCATIONS = {
-  current: "setagaya",
-  previous: "nakano",
-};
-
 /*
  * 街によって名前が違う同じ品目の対応表（任意）。
  * 1行に「街のID: その街での品目名」を並べると、どの組み合わせでも同じ品目として扱います。
