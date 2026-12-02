@@ -1,0 +1,4812 @@
+[
+  {
+    "town": "西区",
+    "blocks": [
+      {
+        "target_blocks": ["内野本郷"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["指扇領辻"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["清河寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["高木"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["中釘"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西新井"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["平方領々家"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["峰岸"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["三橋６丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮前町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西大宮１～３丁目（旧指扇地区を除く）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西大宮４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["指扇"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["指扇領別所"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宝来"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西大宮１～３丁目（旧指扇地区）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["飯田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["飯田新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["植田谷本"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["植田谷本村新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["佐知川"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["三条町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["島根"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["昭和"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["塚本（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["塚本町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["土屋"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["中野林"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["西遊馬"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["二ツ宮"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["プラザ"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["水判土"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["三橋５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["湯木町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "北区",
+    "blocks": [
+      {
+        "target_blocks": ["日進町１丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["植竹町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["土呂町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["土呂町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["盆栽町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["見沼１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["大成町４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["東大成町１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮原町１・２・４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["吉野町１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["今羽町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["本郷町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["櫛引町２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["日進町２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["奈良町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["日進町３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["別所町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮原町３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "中央区",
+    "blocks": [
+      {
+        "target_blocks": ["大戸１～６丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["新中里１～５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["下落合（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["下落合２・３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["鈴谷１～９丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["下落合４～７丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["桜丘１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["本町西１～６丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["本町東１～７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["円阿弥１～７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["上落合１～９丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["新都心"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["上峰１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["八王子１～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "大宮区",
+    "blocks": [
+      {
+        "target_blocks": ["東町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["天沼町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["吉敷町１丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["吉敷町２丁目（線路より東）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["吉敷町３・４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["北袋町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["下町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["浅間町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["大門町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["仲町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮町１～５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["寿能町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["高鼻町１～４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["土手町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["堀の内町１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["三橋１丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["三橋２～４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["大成町２・３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大原６・７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["櫛引町１丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["大成町１丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["上小町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["吉敷町２丁目（線路より西）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["桜木町１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["桜木町４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["錦町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "見沼区",
+    "blocks": [
+      {
+        "target_blocks": ["南中野"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["南中丸"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["加田屋１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["加田屋新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["片柳（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["片柳１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["片柳東"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["上山口新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["笹丸"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["新右エ門新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["染谷（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["染谷１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["中川"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["西山新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["西山村新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["東新井"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["御蔵"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["見山"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["山"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["東大宮１～７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["堀崎町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["丸ヶ崎（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["丸ヶ崎町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["小深作"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["島町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["島町１～２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["春岡１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["春野１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["深作（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["深作１～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮ヶ谷塔（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮ヶ谷塔１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["新堤"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["東宮下（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["東宮下１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["東門前"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["膝子"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["風渡野（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["風渡野１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["大和田町１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["蓮沼"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "桜区",
+    "blocks": [
+      {
+        "target_blocks": ["田島４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西堀ラミーユ浦和ハイライズ"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["大久保団地"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["上大久保"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["下大久保"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["田島１～３・５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["田島６丁目（団地）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大久保領家"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["五関"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["桜田１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["神田"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["塚本"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["道場（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["道場１・３～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["西堀"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["西堀１～10丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["町谷（大字）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["町谷１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["南元宿"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["南元宿１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["新開"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["新開１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["田島７～10丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["道場２丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["在家"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["栄和"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["栄和１～６丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宿"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["白鍬"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["中島"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["中島１～４丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["山久保"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["山久保１・２丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "浦和区",
+    "blocks": [
+      {
+        "target_blocks": ["神明１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["高砂１丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["仲町１丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["東高砂町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["北浦和１・３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["北浦和２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["針ヶ谷１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["前地１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["大原１～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["上木崎１～８丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["木崎１～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["北浦和５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["皇山町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大東１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["高砂３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["仲町２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["針ヶ谷４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["東仲町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["三崎"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["領家４・７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["北浦和４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["常盤５・９・10丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["駒場１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["瀬ヶ崎１～５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["領家１～３・５・６丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["岸町６・７丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["高砂２丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["高砂４丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["常盤１・２丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["常盤３・４・６～８丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["仲町３・４丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["岸町１～５丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "金曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["東岸町"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["元町１～３丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["本太１～５丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "南区",
+    "blocks": [
+      {
+        "target_blocks": ["内谷４～７丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["白幡１・３～６丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["沼影１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["曲本４・５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["南浦和１～４丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["辻２～６丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["円正寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷口（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷口（飛地）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["広ヶ谷戸"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["神明１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["南本町１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["根岸１～５丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["四谷１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["鹿手袋１～７丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["関１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["内谷１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["曲本１～３丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["松本１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷場１・２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪４・５丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["別所１～７丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "火曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["白幡２丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "金曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["辻１・７・８丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "金曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["文蔵１～５丁目"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "金曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷口（イーストシティ）"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪（イーストシティ）"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["南浦和団地"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "緑区",
+    "blocks": [
+      {
+        "target_blocks": ["芝原１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["馬場１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["松木１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["三浦"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["見沼"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["三室"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮本１・２丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大牧"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大間木（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大間木２・３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷口"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["下山口新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["中尾"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["蓮見新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["東浦和１～９丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大崎"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["上野田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["北原"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["玄蕃新田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["下野田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["大門"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["代山"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["高畑"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["寺山"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["中野田"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["南部領辻"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["東大門１～３丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["間宮"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["美園1～6丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "木曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      },
+      {
+        "target_blocks": ["道祖土２丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["山崎１丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田窪１丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "火曜日",
+          "can": "火曜日",
+          "pet_bottle": "火曜日",
+          "plastic": "火曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["道祖土１・３・４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["原山１～４丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "水曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["東浦和（イーストシティ）"],
+        "schedule": {
+          "burnable": "水曜日・土曜日",
+          "non_burnable": "木曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "木曜日",
+          "cloth": "木曜日",
+          "hazardous": "木曜日"
+        }
+      }
+    ]
+  },
+  {
+    "town": "岩槻区",
+    "blocks": [
+      {
+        "target_blocks": ["愛宕町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["岩槻"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["加倉1564-1～1596-3、掛"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["金重"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["並木1・2丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西原"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西原台1・2丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["西町1～5丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["日の出町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["平林寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["本宿"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["馬込"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["南辻"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["南平野"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["箕輪"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["宮町1・2丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["美幸町"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "月曜日",
+          "glass": "木曜日",
+          "can": "木曜日",
+          "pet_bottle": "木曜日",
+          "plastic": "木曜日",
+          "paper": "月曜日",
+          "cloth": "月曜日",
+          "hazardous": "月曜日"
+        }
+      },
+      {
+        "target_blocks": ["相野原"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["上野（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["上野1～6丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["裏慈恩寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["表慈恩寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["鹿室"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["上里1・2丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["古ヶ場（大字）"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["古ヶ場1・2丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["小溝"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["慈恩寺"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["諏訪1～5丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["徳力"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["東岩槻1～3丁目"],
+        "schedule": {
+          "burnable": "火曜日・金曜日",
+          "non_burnable": "水曜日",
+          "glass": "月曜日",
+          "can": "月曜日",
+          "pet_bottle": "月曜日",
+          "plastic": "月曜日",
+          "paper": "水曜日",
+          "cloth": "水曜日",
+          "hazardous": "水曜日"
+        }
+      },
+      {
+        "target_blocks": ["大口"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["太田1～3丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大戸"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大野島"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大森"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["大谷"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["城町1・2丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["仲町1・2丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["長宮"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["新方須賀"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["東岩槻4～6丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["本町3～6丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["本丸1～4丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["増長"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["南平野1～5丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "火曜日",
+          "glass": "金曜日",
+          "can": "金曜日",
+          "pet_bottle": "金曜日",
+          "plastic": "金曜日",
+          "paper": "火曜日",
+          "cloth": "火曜日",
+          "hazardous": "火曜日"
+        }
+      },
+      {
+        "target_blocks": ["飯塚"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["浮谷"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["尾ヶ崎"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["尾ヶ崎新田"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["釣上"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["釣上新田"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["加倉1～5丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["加倉（1564-1～1596-3を除く）"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["柏崎"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["黒谷"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["笹久保"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["笹久保新田"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["城南1～5丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["真福寺"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["末田"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["高曽根"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["野孫"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["原町"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["東町1・2丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["府内1～4丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["本町1・2丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["美園東1～3丁目"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["南下新井"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["村国"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["谷下"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      },
+      {
+        "target_blocks": ["横根"],
+        "schedule": {
+          "burnable": "月曜日・木曜日",
+          "non_burnable": "金曜日",
+          "glass": "水曜日",
+          "can": "水曜日",
+          "pet_bottle": "水曜日",
+          "plastic": "水曜日",
+          "paper": "金曜日",
+          "cloth": "金曜日",
+          "hazardous": "金曜日"
+        }
+      }
+    ]
+  }
+]
