@@ -5,7 +5,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { GoogleGenAI } from "@google/genai";
-import { MUNICIPALITY_CONFIG, DEFAULT_LOCATIONS, ITEM_ALIASES } from "./src/config/municipalities.js";
+import { MUNICIPALITY_CONFIG, ITEM_ALIASES } from "./src/config/municipalities.js";
 import { GARBAGE_CATEGORIES, mapCategory } from "./src/utils/garbage-mapping.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -64,6 +64,32 @@ const PUBLIC_FILES = {
 for (const [route, file] of Object.entries(PUBLIC_FILES)) {
   app.get(route, (req, res) => res.sendFile(path.join(__dirname, file)));
 }
+
+/*
+ * 検索エンジン向けのファイル。公開URLはアクセスされたドメインから作るので、
+ * Render のURLが決まる前でも、独自ドメインに変えても書き換えずに済む。
+ */
+function getSiteOrigin(req) {
+  return `${req.protocol}://${req.get("host")}`;
+}
+
+app.get("/robots.txt", (req, res) => {
+  res.type("text/plain").send(
+    ["User-agent: *", "Allow: /", "Disallow: /api/", "", `Sitemap: ${getSiteOrigin(req)}/sitemap.xml`, ""].join("\n"),
+  );
+});
+
+app.get("/sitemap.xml", (req, res) => {
+  res.type("application/xml").send(
+    [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+      `  <url><loc>${getSiteOrigin(req)}/</loc></url>`,
+      "</urlset>",
+      "",
+    ].join("\n"),
+  );
+});
 
 // フォルダ単位の公開は、そのフォルダを起点にする（「..」などで外のファイルに届かないようにするため）
 app.use("/src", express.static(path.join(__dirname, "src"), { dotfiles: "ignore" }));
@@ -423,11 +449,17 @@ app.post("/api/identify", async (req, res) => {
   try {
     const { imageBase64, mediaType, fileKey } = req.body ?? {};
 
-    // 画面の地域設定（今の街・前の街）。未指定や未登録の街は初期設定を使う
-    const pickCity = (value, fallback) =>
-      typeof value === "string" && Object.hasOwn(MUNICIPALITY_CONFIG, value) ? value : fallback;
-    const currentCity = pickCity(req.body?.currentCity, DEFAULT_LOCATIONS.current);
-    const previousCity = pickCity(req.body?.previousCity, DEFAULT_LOCATIONS.previous);
+    // 画面の地域設定（今の街・前の街）。登録されている街だけを受け付ける
+    const isKnownCity = (value) =>
+      typeof value === "string" && Object.hasOwn(MUNICIPALITY_CONFIG, value);
+    const currentCity = req.body?.currentCity;
+    const previousCity = req.body?.previousCity;
+
+    if (!isKnownCity(currentCity) || !isKnownCity(previousCity)) {
+      return res.status(400).json({
+        error: "地域設定の自治体を選び直してから、もう一度お試しください。",
+      });
+    }
 
     if (fileKey !== undefined && (typeof fileKey !== "string" || fileKey.length > 300)) {
       return res.status(400).json({
@@ -492,15 +524,19 @@ app.post("/api/identify", async (req, res) => {
       });
     }
 
+    // HEIC/HEIF は、iPhone の写真をブラウザで変換できなかったときにそのまま送られてくる
+    // （Gemini は HEIC/HEIF も読める）
     const allowedMediaTypes = new Set([
       "image/jpeg",
       "image/png",
       "image/webp",
+      "image/heic",
+      "image/heif",
     ]);
 
     if (!allowedMediaTypes.has(mediaType)) {
       return res.status(400).json({
-        error: "JPEG、PNG、WebP形式の画像を指定してください。",
+        error: "JPEG、PNG、WebP、HEIC形式の画像を指定してください。",
       });
     }
 

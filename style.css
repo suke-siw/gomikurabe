@@ -516,6 +516,36 @@ select:disabled {
   margin-top: 9px;
 }
 
+/* ボタンが1つのとき（iPhone・iPad・パソコン）は横幅いっぱいにする */
+.photo-buttons.is-single {
+  grid-template-columns: 1fr;
+}
+
+/* 1地域モード（今と前が同じ場所）：比較一覧タブを隠し、結果を1つの欄だけにする */
+.location-mode-notice {
+  margin: 12px 16px 0;
+  padding: 10px 12px;
+  border: 1px solid #a7f3d0;
+  border-radius: 12px;
+  background: #ecfdf5;
+  color: #065f46;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+}
+
+.is-single-location .tabs {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.is-single-location .individual-comparison {
+  grid-template-columns: 1fr;
+}
+
+.is-single-location .individual-comparison > .result-card + .result-card {
+  display: none;
+}
+
 .photo-btn {
   position: relative;
   display: flex;
@@ -545,6 +575,12 @@ select:disabled {
   border-color: var(--border);
   background: #fff;
   color: var(--text);
+}
+
+/* 判定中は押せないことが分かるように薄くする */
+.photo-btn.is-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
 }
 
 .photo-btn:focus-within {
