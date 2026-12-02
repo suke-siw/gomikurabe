@@ -505,11 +505,12 @@ function formatNextCollection(dayText, cityId, fromDate = new Date()) {
 
   const { date } = next;
   const untilJanuary = MUNICIPALITIES[cityId]?.yearEndUntilJanuary ?? 7;
-  const inYearEnd =
-    next.isYearEnd ||
-    (date.getMonth() === 0 && date.getDate() <= untilJanuary);
 
-  if (inYearEnd) return "次回：年末年始のため自治体の案内を確認";
+  if (next.isYearEnd) return "次回：年末年始のため自治体の案内を確認";
+  // 1月に収集日がずれる自治体（例：白岡市）は、設定した日まで日付を出さない
+  if (date.getMonth() === 0 && date.getDate() <= untilJanuary) {
+    return "次回：1月は収集日が変わるため自治体の案内を確認";
+  }
 
   const today = new Date(fromDate.getFullYear(), fromDate.getMonth(), fromDate.getDate());
   const diffDays = Math.round((date - today) / 86400000);
@@ -809,7 +810,7 @@ function renderComparisonList({ appendFrom = 0 } = {}) {
   // 同じ自治体の中での引っ越しは分別ルールが同じなので、説明だけを出す
   if (isSameCityMove()) {
     const name = MUNICIPALITIES[appState.current.city]?.name ?? "同じ自治体";
-    const message = `今と前は同じ自治体（${name}）なので、分別のルールは変わりません。収集日の違いは「収集日」タブで確認してください。`;
+    const message = `今と前は同じ自治体（${name}）なので、分別のルールは変わりません。収集日の違いは「ごみ出しスケジュール（収集日）」タブで確認してください。`;
     elements.comparisonMessage.textContent = "";
     elements.comparisonResults.append(createTextElement("p", "empty-state", message));
     return;

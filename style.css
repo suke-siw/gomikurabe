@@ -577,6 +577,12 @@ select:disabled {
   color: var(--text);
 }
 
+/* 判定中は押せないことが分かるように薄くする */
+.photo-btn.is-disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 .photo-btn:focus-within {
   outline: 3px solid rgba(16, 185, 129, 0.35);
   outline-offset: 2px;

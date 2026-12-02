@@ -114,15 +114,66 @@ function createElement(tagName, className, text) {
   return element;
 }
 
-async function resizeImageToBase64(file) {
-  let bitmap;
+const DECODE_TIMEOUT_MS = 15_000;
+const UNREADABLE_IMAGE_MESSAGE =
+  "この画像は読み込めませんでした。JPEG・PNG形式の写真を選ぶか、カメラで撮影してください。";
+
+/** 決まった時間で打ち切る（画像の読み込みが終わらずに画面が止まったままにならないようにする） */
+function withTimeout(promise, ms) {
+  let timer;
+  return Promise.race([
+    promise,
+    new Promise((_, reject) => {
+      timer = setTimeout(() => reject(new Error("timeout")), ms);
+    }),
+  ]).finally(() => clearTimeout(timer));
+}
+
+/** <img> で画像を読み込む（createImageBitmap が使えない・失敗する端末向け） */
+function loadImageElement(file) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(file);
+    const image = new Image();
+    image.onload = () => {
+      URL.revokeObjectURL(url);
+      resolve(image);
+    };
+    image.onerror = () => {
+      URL.revokeObjectURL(url);
+      reject(new Error("decode"));
+    };
+    image.src = url;
+  });
+}
+
+/*
+ * 写真を描画できる形で読み込む。iPhone の HEIC など、createImageBitmap で読めない・
+ * 終わらない場合があるため、時間を区切って <img> での読み込みも試す。
+ */
+async function decodeImage(file) {
+  if (typeof createImageBitmap === "function") {
+    try {
+      const bitmap = await withTimeout(createImageBitmap(file), DECODE_TIMEOUT_MS);
+      return { source: bitmap, width: bitmap.width, height: bitmap.height, close: () => bitmap.close?.() };
+    } catch {
+      // 下の <img> での読み込みを試す
+    }
+  }
 
   try {
-    bitmap = await createImageBitmap(file);
+    const image = await withTimeout(loadImageElement(file), DECODE_TIMEOUT_MS);
+    return { source: image, width: image.naturalWidth, height: image.naturalHeight, close: () => {} };
   } catch {
-    throw new Error(
-      "この画像は読み込めませんでした。JPEG・PNG形式の写真を選ぶか、カメラで撮影してください。",
-    );
+    throw new Error(UNREADABLE_IMAGE_MESSAGE);
+  }
+}
+
+async function resizeImageToBase64(file) {
+  const bitmap = await decodeImage(file);
+
+  if (!bitmap.width || !bitmap.height) {
+    bitmap.close();
+    throw new Error(UNREADABLE_IMAGE_MESSAGE);
   }
 
   const maxDimension = 1500;
@@ -139,12 +190,12 @@ async function resizeImageToBase64(file) {
 
   const context = canvas.getContext("2d");
   if (!context) {
-    bitmap.close?.();
+    bitmap.close();
     throw new Error("画像を処理できませんでした。");
   }
 
-  context.drawImage(bitmap, 0, 0, width, height);
-  bitmap.close?.();
+  context.drawImage(bitmap.source, 0, 0, width, height);
+  bitmap.close();
 
   const dataUrl = canvas.toDataURL("image/jpeg", 0.85);
   const separator = dataUrl.indexOf(",");
@@ -331,6 +382,7 @@ function renderResults(results, cities) {
   resultsElement.replaceChildren();
 
   if (!Array.isArray(results) || results.length === 0) {
+    showStandardResults();
     setStatus("候補が見つかりませんでした。名前で検索してください。");
     return;
   }
@@ -354,16 +406,49 @@ function renderResults(results, cities) {
 
 const REQUEST_TIMEOUT_MS = 50_000;
 
+/** 写真判定の候補を閉じたあと、通常の検索結果の欄を使えるように戻す */
+function showStandardResults() {
+  if (standardResults) {
+    standardResults.hidden = false;
+  }
+}
+
+// 判定中かどうか（判定中は次の写真を受け付けない）
+let identifying = false;
+
+/** 判定中は写真のボタンを押せないようにする（連打で二重に送らないため） */
+function setPhotoButtonsBusy(busy) {
+  identifying = busy;
+
+  for (const fileInput of fileInputs) {
+    fileInput.disabled = busy;
+    fileInput.closest(".photo-btn")?.classList.toggle("is-disabled", busy);
+  }
+}
+
+/*
+ * 画像かどうか。HEIC は端末によって種類が空のまま渡されるため、拡張子でも判定する。
+ * PDF などの画像以外は、ここで断る。
+ */
+function isImageFile(file) {
+  if (file.type) return file.type.startsWith("image/");
+  return /\.(jpe?g|png|webp|gif|heic|heif|avif|bmp)$/i.test(file.name || "");
+}
+
 async function identifyPhoto(file) {
   clearLoadingTimers();
 
-  if (!file.type.startsWith("image/")) {
-    setStatus("画像ファイルを選択してください。");
+  if (!isImageFile(file)) {
+    setStatus("写真（JPEG・PNG・HEIC などの画像）を選んでください。PDFなどの画像以外のファイルは判定できません。");
     return;
   }
 
+  setPhotoButtonsBusy(true);
+
   resultsElement.replaceChildren();
   setLoadingStatus("画像を最適化・縮小しています...");
+  // 判定中の表示が画面の外にあっても気づけるように、表示位置まで動かす
+  statusElement?.scrollIntoView({ block: "nearest", behavior: "smooth" });
 
   if (searchResult) {
     searchResult.classList.remove("hidden");
@@ -436,7 +521,10 @@ async function identifyPhoto(file) {
     });
   } catch (error) {
     clearLoadingTimers();
+    showStandardResults();
     setStatus(error.message || "写真判定に失敗しました。");
+  } finally {
+    setPhotoButtonsBusy(false);
   }
 }
 
@@ -444,7 +532,7 @@ if (statusElement && resultsElement) {
   for (const fileInput of fileInputs) {
     fileInput.addEventListener("change", (event) => {
       const file = event.target.files?.[0];
-      if (!file) return;
+      if (!file || identifying) return;
 
       identifyPhoto(file);
       // 同じ写真をもう一度選んでも反応するように、選択状態を戻す
@@ -459,7 +547,13 @@ if (statusElement && resultsElement) {
  */
 if (itemSearch) {
   itemSearch.addEventListener("input", () => {
-    if (selectingCandidate || resultsElement.childElementCount === 0) return;
+    if (selectingCandidate || identifying) return;
+
+    // 「候補が見つかりませんでした」などの案内は、名前で入力し始めたら消す
+    if (resultsElement.childElementCount === 0) {
+      setStatus("");
+      return;
+    }
 
     clearLoadingTimers();
     resultsElement.replaceChildren();
