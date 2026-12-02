@@ -94,6 +94,7 @@ app.get("/sitemap.xml", (req, res) => {
 // フォルダ単位の公開は、そのフォルダを起点にする（「..」などで外のファイルに届かないようにするため）
 app.use("/src", express.static(path.join(__dirname, "src"), { dotfiles: "ignore" }));
 app.use("/data", express.static(path.join(__dirname, "data"), { dotfiles: "ignore" }));
+app.use('/images', express.static(path.join(__dirname, 'images'), { dotfiles: 'ignore' }));
 
 /*
  * 写真判定の利用回数の制限（公開後に無料枠を使い切られないようにする）。
