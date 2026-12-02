@@ -524,15 +524,19 @@ app.post("/api/identify", async (req, res) => {
       });
     }
 
+    // HEIC/HEIF は、iPhone の写真をブラウザで変換できなかったときにそのまま送られてくる
+    // （Gemini は HEIC/HEIF も読める）
     const allowedMediaTypes = new Set([
       "image/jpeg",
       "image/png",
       "image/webp",
+      "image/heic",
+      "image/heif",
     ]);
 
     if (!allowedMediaTypes.has(mediaType)) {
       return res.status(400).json({
-        error: "JPEG、PNG、WebP形式の画像を指定してください。",
+        error: "JPEG、PNG、WebP、HEIC形式の画像を指定してください。",
       });
     }
 

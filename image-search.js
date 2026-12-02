@@ -168,7 +168,55 @@ async function decodeImage(file) {
   }
 }
 
+// サーバーが受け付ける画像の大きさの上限（server.js の MAX_IMAGE_BYTES と同じ）
+const MAX_ORIGINAL_BYTES = 10 * 1024 * 1024;
+
+function isHeicFile(file) {
+  return /^image\/hei[cf]/i.test(file.type || "") || /\.hei[cf]$/i.test(file.name || "");
+}
+
+/** ファイルをそのまま base64 にする */
+function readFileAsBase64(file) {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const dataUrl = String(reader.result || "");
+      const separator = dataUrl.indexOf(",");
+      if (separator < 0) reject(new Error("read"));
+      else resolve(dataUrl.slice(separator + 1));
+    };
+    reader.onerror = () => reject(new Error("read"));
+    reader.readAsDataURL(file);
+  });
+}
+
+/*
+ * 写真を縮小して JPEG にする。iPhone の HEIC 写真はブラウザで読めないことがあるため、
+ * そのときは元の写真をそのまま送る（Gemini は HEIC を読める）。
+ */
 async function resizeImageToBase64(file) {
+  try {
+    return await resizeDecodableImage(file);
+  } catch (error) {
+    if (!isHeicFile(file)) throw error;
+
+    if (file.size > MAX_ORIGINAL_BYTES) {
+      throw new Error(
+        "写真が大きすぎて送れませんでした。カメラで撮影し直すか、品目名で検索してください。",
+      );
+    }
+
+    try {
+      const imageBase64 = await readFileAsBase64(file);
+      const mediaType = /heif/i.test(file.type || file.name) ? "image/heif" : "image/heic";
+      return { imageBase64, mediaType };
+    } catch {
+      throw error;
+    }
+  }
+}
+
+async function resizeDecodableImage(file) {
   const bitmap = await decodeImage(file);
 
   if (!bitmap.width || !bitmap.height) {
