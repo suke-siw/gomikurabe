@@ -65,6 +65,32 @@ for (const [route, file] of Object.entries(PUBLIC_FILES)) {
   app.get(route, (req, res) => res.sendFile(path.join(__dirname, file)));
 }
 
+/*
+ * 検索エンジン向けのファイル。公開URLはアクセスされたドメインから作るので、
+ * Render のURLが決まる前でも、独自ドメインに変えても書き換えずに済む。
+ */
+function getSiteOrigin(req) {
+  return `${req.protocol}://${req.get("host")}`;
+}
+
+app.get("/robots.txt", (req, res) => {
+  res.type("text/plain").send(
+    ["User-agent: *", "Allow: /", "Disallow: /api/", "", `Sitemap: ${getSiteOrigin(req)}/sitemap.xml`, ""].join("\n"),
+  );
+});
+
+app.get("/sitemap.xml", (req, res) => {
+  res.type("application/xml").send(
+    [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+      `  <url><loc>${getSiteOrigin(req)}/</loc></url>`,
+      "</urlset>",
+      "",
+    ].join("\n"),
+  );
+});
+
 // フォルダ単位の公開は、そのフォルダを起点にする（「..」などで外のファイルに届かないようにするため）
 app.use("/src", express.static(path.join(__dirname, "src"), { dotfiles: "ignore" }));
 app.use("/data", express.static(path.join(__dirname, "data"), { dotfiles: "ignore" }));

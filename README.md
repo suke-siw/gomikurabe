@@ -223,6 +223,14 @@ gomikurabe/
 - 写真判定は、同じ利用者（IPアドレス）から10分あたり20回まで（`RATE_LIMIT_MAX` で変更可）
 - ブラウザに公開されるのは画面に必要なファイル（`index.html`・CSS・JS・`src/`・`data/`）だけ。`server.js` や `.env` などは公開されない
 
+### 検索で出るようにする（Google）
+
+- `robots.txt` と `sitemap.xml` はサーバーが自動で返す（公開URLはアクセスされたドメインから作るので、書き換え不要）
+- 公開後、[Google Search Console](https://search.google.com/search-console) で「URLプレフィックス」に公開URLを登録する
+  - 所有権の確認は「HTMLタグ」を選び、表示された `<meta name="google-site-verification" …>` を `index.html` の `<head>` に追加して push する
+  - 確認できたら「サイトマップ」に `sitemap.xml` を送信し、「URL検査」で公開URLの「インデックス登録をリクエスト」を押す
+- 検索結果に出るまで数日〜数週間かかる
+
 ## ⚠️ 注意（チーム全員へ）
 
 - **APIキーを絶対にコミットしない**。`.env.example` をコピーして `.env` を作り（`cp .env.example .env`）、そこにキーを書く。`.env` と `node_modules/` は `.gitignore` で除外済み
