@@ -38,6 +38,12 @@ export function mapCategory(sourceCategory, municipalityId = "") {
 
   if (!value) return GARBAGE_CATEGORIES.RESOURCE;
 
+  // 自治体ごとの決まった読み替え（例：さいたま市の「小型家電等」→ もえないごみの日）
+  const categoryMap = MUNICIPALITY_CONFIG[municipalityId]?.categoryMap ?? {};
+  for (const [sourceName, category] of Object.entries(categoryMap)) {
+    if (normalizeText(sourceName) === value) return category;
+  }
+
   if (/(粗大|大型|oversized|bulky)/.test(value)) {
     return GARBAGE_CATEGORIES.OVERSIZED;
   }
@@ -62,7 +68,8 @@ export function mapCategory(sourceCategory, municipalityId = "") {
     return GARBAGE_CATEGORIES.HAZARDOUS;
   }
 
-  if (/(可燃|燃やす|燃やせる|燃える|burnable)/.test(value)) {
+  // 「もえるごみ」「もえないごみ」のようにひらがなで書く自治体（さいたま市など）にも対応する
+  if (/(可燃|燃やす|燃やせる|燃える|もやす|もやせる|もえる|burnable)/.test(value)) {
     return GARBAGE_CATEGORIES.BURNABLE;
   }
 
@@ -72,7 +79,7 @@ export function mapCategory(sourceCategory, municipalityId = "") {
       : GARBAGE_CATEGORIES.NON_BURNABLE;
   }
 
-  if (/(不燃|燃やさない|燃やせない|燃えない|nonburnable|non_burnable)/.test(value)) {
+  if (/(不燃|燃やさない|燃やせない|燃えない|もやさない|もやせない|もえない|nonburnable|non_burnable)/.test(value)) {
     return municipalityId === "setagaya"
       ? GARBAGE_CATEGORIES.SETAGAYA_NON_BURNABLE
       : GARBAGE_CATEGORIES.NON_BURNABLE;

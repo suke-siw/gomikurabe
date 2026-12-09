@@ -15,6 +15,9 @@
  * sources にはデータの出典（資料名と公式ページのURL）を、verifiedOn には収集日データを
  * 公式の資料と照合した日（例："2026-11-25"）を書く。画面下の「データの出典」に表示される。
  *
+ * categoryMap（任意）：データの分別区分のうち、上の自動判定では正しく読めないものを、
+ * 分別区分のID（下の scheduleKeys の左側と同じもの）に読み替える。
+ *
  * yearEndUntilJanuary（任意）：1月に収集日がずれる自治体は、1月の何日まで次回収集日を出さないかを書く
  * （書かなければ 1/7 まで）。
  *
@@ -325,6 +328,85 @@ export const MUNICIPALITY_CONFIG = {
       self_carry:
         "集積所には出せません。環境センター（蓮田白岡衛生組合）へ直接持ち込んでください。受付は平日8:30〜11:30・13:00〜16:30、土曜8:30〜12:00（祝日を除く）。10kgにつき220円（税抜）です。",
     },
+
+    curbsideOverrides: {},
+
+    displayCategoryOverrides: {},
+  },
+
+  /*
+   * 出典：さいたま市「ごみの出し方」「家庭ごみの収集曜日」「粗大ごみ・特定適正処理困難物の出し方」
+   * 町名・地区の欄で「区」を、丁目・区域の欄で町名を選ぶ（収集日は町名ごとに決まっている）。
+   * 古紙類と繊維、もえないごみと有害危険ごみは、どの町名でも同じ曜日（データで確認）。
+   */
+  saitama: {
+    name: "さいたま市",
+
+    sources: [
+      {
+        title: "さいたま市「ごみの出し方」",
+        url: "https://www.city.saitama.lg.jp/001/006/010/003/index.html",
+      },
+      {
+        title: "さいたま市「家庭ごみの収集曜日について」",
+        url: "https://www.city.saitama.lg.jp/001/006/010/003/p001912.html",
+      },
+    ],
+
+    itemsUrl: "data/saitama_garbage_items.json",
+    schedulesUrl: "data/saitama_garbage_schedules.json",
+
+    scheduleKeys: {
+      burnable: ["burnable"],
+      non_burnable: ["non_burnable"],
+      hazardous: ["hazardous"],
+      glass: ["glass"],
+      can: ["can"],
+      bottle: ["pet_bottle"],
+      plastic: ["plastic"],
+      resource: ["paper", "cloth"],
+    },
+
+    scheduleRows: [
+      { key: "burnable", label: "もえるごみ" },
+      { key: "non_burnable", label: "もえないごみ" },
+      { key: "hazardous", label: "有害危険ごみ" },
+      { key: "glass", label: "びん" },
+      { key: "can", label: "かん" },
+      { key: "pet_bottle", label: "ペットボトル" },
+      { key: "plastic", label: "プラスチック資源" },
+      { key: "paper", label: "古紙類" },
+      { key: "cloth", label: "繊維" },
+    ],
+
+    // データの区分名のうち、自動判定では読めないもの
+    categoryMap: {
+      // 小型家電は「もえないごみ」として収集所に出せる（市の小型家電回収ボックスにも出せる）
+      小型家電等: "non_burnable",
+      市で収集・処理できないもの: "not_collected",
+      家電リサイクル品目: "not_collected",
+      // 珪藻土製品は回収停止中で、環境センターへの直接搬入のみ（区分名の欄に案内文が入っている）
+      "アプリ等でお知らせいたします。 / https://www.city.saitama.jp/001/006/001/p077486.html": "not_collected",
+    },
+
+    designatedBag: "指定ごみ袋：なし（もえないごみ・有害危険ごみは透明の袋に入れる）",
+
+    oversizedApplicationUrl: "https://www.sodai.city.saitama.jp/eco/view/saitama/top.html",
+    oversizedApplicationLabel: "さいたま市 粗大ごみインターネット受付",
+    oversizedApplicationTel: "048-878-0053",
+    oversizedApplicationTelLabel: "電話 048-878-0053（平日）",
+    oversizedDetailsUrl: "https://www.city.saitama.lg.jp/001/006/010/003/p072165.html",
+
+    scheduleNotes: [
+      "収集日の朝8時30分までに出してください。",
+      "祝日も通常どおり収集します。",
+      "小型家電等は、もえないごみの日に出すか、市内施設の小型家電回収ボックスに入れてください。",
+      "年末年始の収集日は市のホームページ等でご確認ください。",
+    ],
+
+    areaNotices: [],
+
+    nonRegularGuides: {},
 
     curbsideOverrides: {},
 
