@@ -335,7 +335,7 @@ export const MUNICIPALITY_CONFIG = {
   },
 
   /*
-   * 出典：さいたま市「ごみの出し方」「家庭ごみの収集曜日」「粗大ごみ・特定適正処理困難物の出し方」
+   * 出典：さいたま市「ごみの出し方」「収集日カレンダー」「粗大ごみ・特定適正処理困難物の出し方」
    * 町名・地区の欄で「区」を、丁目・区域の欄で町名を選ぶ（収集日は町名ごとに決まっている）。
    * 古紙類と繊維、もえないごみと有害危険ごみは、どの町名でも同じ曜日（データで確認）。
    */
@@ -344,12 +344,12 @@ export const MUNICIPALITY_CONFIG = {
 
     sources: [
       {
-        title: "さいたま市「ごみの出し方」",
-        url: "https://www.city.saitama.lg.jp/001/006/010/003/index.html",
+        title: "さいたま市「ごみ分別辞典」",
+        url: "https://www.city.saitama.lg.jp/001/006/010/003/p042612.html?page=dictionary",
       },
       {
-        title: "さいたま市「家庭ごみの収集曜日について」",
-        url: "https://www.city.saitama.lg.jp/001/006/010/003/p001912.html",
+        title: "さいたま市「収集日カレンダー」",
+        url: "https://www.city.saitama.lg.jp/001/006/010/003/p042612.html?page=area",
       },
     ],
 
